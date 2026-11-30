@@ -291,7 +291,7 @@ export function pastasDosCompendios(packs) {
 export function escreverManifesto(packs) {
 	const pkg = JSON.parse(fs.readFileSync(path.join(RAIZ, "package.json"), "utf8"));
 	const versao = pkg.version;
-	const repo = "https://github.com/CaueCunha/giriarpg-fim-dos-tempos";
+	const repo = "https://github.com/CaueCunha/t20-giria-fim-dos-tempos-campanha";
 	const manifesto = {
 		id: MODULO,
 		title: "T20 Giria - Fim dos Tempos (Campanha)",
